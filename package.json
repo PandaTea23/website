@@ -9,7 +9,9 @@
     "dev:backend": "nodemon server/server.js --watch server",
     "build": "vite build",
     "preview": "vite preview",
-    "start": "node server/server.js"
+    "start": "node server/server.js",
+    "sync:essays": "node scripts/sync-substack.mjs",
+    "sync:plate": "node scripts/sync-plate-charts.mjs"
   },
   "dependencies": {
     "@radix-ui/react-select": "^2.3.1",
